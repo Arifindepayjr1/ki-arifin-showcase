@@ -1,9 +1,5 @@
 name = "ki-arifin-showcase"
 pages_build_output_dir = "dist"
 
-# Used by preview builds
-[vars]
-NODE_VERSION = "20"
-
 [env.production.vars]
 NODE_VERSION = "20"
