@@ -1,60 +1,33 @@
 import type { Config } from "tailwindcss";
 
 export default {
-  darkMode: ["class"],
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
   theme: {
-    container: {
-      center: true,
-      padding: "1.5rem",
-      screens: { "2xl": "1200px" },
-    },
     extend: {
-      fontFamily: {
-        sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
-        display: ["Sora", "Inter", "ui-sans-serif", "sans-serif"],
-        mono: ["JetBrains Mono", "ui-monospace", "monospace"],
-      },
       colors: {
-        border: "hsl(var(--border))",
-        input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
-        primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
-          glow: "hsl(var(--primary-glow))",
-        },
-        secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
-        },
-        destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
-        },
-        muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
-        },
-        accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
-        },
-        popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
-        },
-        card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
-        },
+        night: "#15183a",
+        midnight: "#1d2345",
+        cream: "#f1e4c9",
+        ivory: "#f7edd6",
+        dusk: "#e9a987",
+        haze: "#a9c8d4",
+        gold: "#f0bf62",
+        seal: "#c9553f",
+        rose: "#e3b9a4",
       },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 4px)",
-        sm: "calc(var(--radius) - 8px)",
+      fontFamily: {
+        sans: ['"Zen Kaku Gothic New"', "system-ui", "sans-serif"],
+        title: ['"Shippori Mincho B1"', "Georgia", "serif"],
+        mono: ['"M PLUS 1 Code"', "ui-monospace", "monospace"],
+        hand: ['"Zen Kurenaido"', "cursive"],
+      },
+      keyframes: {
+        train: { from: { left: "-42%" }, to: { left: "104%" } },
+        drift: { to: { transform: "translateX(-7%)" } },
+      },
+      animation: {
+        train: "train 46s linear infinite",
+        drift: "drift 70s ease-in-out infinite alternate",
       },
     },
   },

@@ -1,9 +1,13 @@
+import night from "../assets/art/night.webp";
+
 const NotFound = () => (
-  <main className="paper lost">
-    <section className="sheet">
-      <h1>No such page</h1>
-      <p>This entry isn't in the book. <a href="/">Back to the first page</a></p>
-    </section>
+  <main className="relative flex min-h-screen items-center bg-night text-ivory">
+    <img src={night} alt="" className="absolute inset-0 h-full w-full object-cover opacity-70" />
+    <div className="wrap">
+      <h1 className="fringe text-[clamp(52px,9vw,120px)]">This scene was cut</h1>
+      <p className="my-5 text-xl">There is no page at this address.</p>
+      <a className="cta" href="/">Back to the film</a>
+    </div>
   </main>
 );
 
