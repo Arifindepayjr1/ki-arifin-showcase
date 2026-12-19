@@ -2,7 +2,7 @@
 
 My portfolio, designed as a paper ledger. Built with React, TypeScript and Vite, and hosted on Cloudflare Pages.
 
-**[Visit the site](https://ki-arifin-showcase.pages.dev)**
+**[Visit the site](https://www.arifin.live)**
 
 ```bash
 npm install
