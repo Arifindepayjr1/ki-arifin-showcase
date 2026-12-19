@@ -3,9 +3,10 @@ import { Hero } from "../components/Hero";
 import { Reveal, Scene } from "../components/Motion";
 import { Poster } from "../components/Poster";
 import { Stack, Tech } from "../components/Tech";
-import { education, profile, skills, softSkills, work } from "../data/profile";
+import { education, merl, profile, skills, softSkills, work } from "../data/profile";
 import avatar from "../assets/avatar.jpg";
 import block from "../assets/art/block.webp";
+import cine from "../assets/art/cine.webp";
 import food from "../assets/art/food.webp";
 import lab from "../assets/art/lab.webp";
 import night from "../assets/art/night.webp";
@@ -92,6 +93,23 @@ const Index = () => {
                 </div>
               </Reveal>
             </div>
+          </div>
+        </section>
+
+        <section className="bg-[#b9aecb] py-20">
+          <div className="wrap spread">
+            <Reveal className="md:col-span-7">
+              <h2 className="text-[clamp(56px,8.6vw,124px)] !leading-[.95] text-[#fff8e6] [text-shadow:3px_3px_0_#4b3a6b]">Merl 1<br />Jivit</h2>
+              <p className="note mb-2 mt-6">Episode 4, January 2026</p>
+              <p className="max-w-[560px] text-xl leading-relaxed">The lights go down. A movie browser for your phone: see what is popular, what is coming soon, or search for any title. More films load as you scroll. I built it on my own, with live data from TMDB.</p>
+              <Stack items={merl.stack} />
+              <div className="mt-8 grid max-w-[600px] grid-cols-3 items-start gap-3">
+                <img className="shot" loading="lazy" width={860} height={1720} src="/work/merl-popular.webp" alt="Popular films in Merl 1 Jivit" />
+                <img className="shot mt-7" loading="lazy" width={860} height={1720} src="/work/merl-search.webp" alt="Search results for spider" />
+                <img className="shot mt-14" loading="lazy" width={860} height={1720} src="/work/merl-upcoming.webp" alt="Upcoming films" />
+              </div>
+            </Reveal>
+            <Reveal className="md:col-span-5"><Poster src={cine} alt="Painted poster: an audience in a red cinema watches a sunset on the big screen" episode="第四話" title="一生分の映画" /></Reveal>
           </div>
         </section>
         <div className="film" aria-hidden="true" />

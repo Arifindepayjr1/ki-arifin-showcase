@@ -100,6 +100,18 @@ export const work: Work[] = [
   },
 ];
 
+// Shown on the site only: it isn't part of the CV. The repository is private, so there is no link.
+export const merl: Work = {
+  id: "merl",
+  title: "Merl 1 Jivit",
+  kind: "Personal project",
+  role: "Mobile Developer",
+  period: "Jan 2026",
+  points: [],
+  stack: ["Flutter", "Dart", "Riverpod", "Dio", "TMDB API"],
+  links: [],
+};
+
 export const skills: [string, string[]][] = [
   ["Frontend", ["React", "Angular", "JavaScript", "HTML", "CSS"]],
   ["Backend", ["Node.js", "Express.js", "NestJS"]],
