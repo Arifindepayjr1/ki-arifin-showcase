@@ -109,7 +109,7 @@ export const merl: Work = {
   period: "Jan 2026",
   points: [],
   stack: ["Flutter", "Dart", "Riverpod", "Dio", "TMDB API"],
-  links: [],
+  links: [{ label: "Try it in the browser", href: "https://www.arifin.live/merl/" }],
 };
 
 export const skills: [string, string[]][] = [

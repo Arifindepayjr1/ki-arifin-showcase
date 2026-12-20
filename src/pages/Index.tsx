@@ -103,6 +103,7 @@ const Index = () => {
               <p className="note mb-2 mt-6">Episode 4, January 2026</p>
               <p className="max-w-[560px] text-xl leading-relaxed">The lights go down. A movie browser for your phone: see what is popular, what is coming soon, or search for any title. More films load as you scroll. I built it on my own, with live data from TMDB.</p>
               <Stack items={merl.stack} />
+              <Links of={merl} />
               <div className="mt-8 grid max-w-[600px] grid-cols-3 items-start gap-3">
                 <img className="shot" loading="lazy" width={860} height={1720} src="/work/merl-popular.webp" alt="Popular films in Merl 1 Jivit" />
                 <img className="shot mt-7" loading="lazy" width={860} height={1720} src="/work/merl-search.webp" alt="Search results for spider" />
