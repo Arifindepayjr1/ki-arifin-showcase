@@ -71,6 +71,8 @@ const Index = () => {
               </p>
               <Stack items={codify.stack} />
               <Links of={codify} />
+              <img className="shot mt-7 max-w-[560px]" loading="lazy" width={2040} height={1515} src="/work/codify.webp" alt="The Codify code runner: a C program with 4 of 4 tests passed" />
+              <p className="mt-4 max-w-[520px] text-[17px] leading-normal">I worked on the code runner in this team project, and built this page so you can try it. The first run can take a minute or two while the servers wake up.</p>
             </Reveal>
             <Reveal className="md:col-span-5 md:col-start-8"><Poster src={block} alt="Painted poster: an apartment block at night with 300 windows, many of them lit" episode="第二話" title="三百の窓" /></Reveal>
           </div>

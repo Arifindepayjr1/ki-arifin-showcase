@@ -58,7 +58,11 @@ export const work: Work[] = [
       "Followed Agile development practices, delivering features incrementally and validating progress sprint by sprint with the team.",
     ],
     stack: ["NestJS", "Docker", "BullMQ", "Redis", "PostgreSQL"],
-    links: [{ label: "Read the code", href: "https://github.com/Arifindepayjr1/Codify-Backend" }],
+    links: [
+      { label: "Try it in the browser", href: "https://codify-code-runner.vercel.app/" },
+      { label: "API docs", href: "https://codify-backend-71pi.onrender.com/api" },
+      { label: "Read the code", href: "https://github.com/Arifindepayjr1/Codify-Backend" },
+    ],
   },
   {
     id: "nham",
