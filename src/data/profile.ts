@@ -1,4 +1,4 @@
-// Everything shown on the site and printed in the CV lives here.
+// Everything shown on the site lives here. The CV is a separate PDF.
 export const profile = {
   name: "Ki Arifin",
   role: "Full Stack Developer",
@@ -104,7 +104,7 @@ export const work: Work[] = [
   },
 ];
 
-// Shown on the site only: it isn't part of the CV. The repository is private, so there is no link.
+// Not part of the CV PDF. The repository is private, so there is no link.
 export const merl: Work = {
   id: "merl",
   title: "Merl 1 Jivit",

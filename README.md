@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Facts, dates and links are in `src/data/profile.ts`, and the scene text is in `src/pages/Index.tsx`. The painted scenes in `src/assets/art` are original. Tool logos come from [Simple Icons](https://simpleicons.org). The CV page at `/cv` uses the same text: after changing it, open `/cv`, print it to PDF and save it as `public/Ki-Arifin-CV.pdf`.
+Facts, dates and links are in `src/data/profile.ts`, and the scene text is in `src/pages/Index.tsx`. The painted scenes in `src/assets/art` are original. Tool logos come from [Simple Icons](https://simpleicons.org). The CV is `public/Ki-Arifin-CV.pdf`: to update it, replace that file. `/cv` redirects to it.
 
 ## Merl 1 Jivit
 
